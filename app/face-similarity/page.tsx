@@ -145,22 +145,22 @@ export default function FaceSimilarityPage() {
   const [comparedNotice, setComparedNotice] = useState(false);
 
   return (
-    <div className="flex-1 bg-[#11141B]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 animate-fade-up">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+    <div className="flex-1 bg-[#11141B] lg:min-h-[calc(100vh-4rem)] lg:flex lg:items-center">
+      <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6 lg:py-5 animate-fade-up">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-center">
           {/* Left Column: Inputs & Action */}
-          <div className="space-y-6">
+          <div className="space-y-4">
             <div>
-              <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F5F5F5]">
+              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F5F5F5]">
                 Face Similarity
               </h1>
-              <p className="text-sm sm:text-base text-[#9AA3B2] mt-2">
+              <p className="text-sm text-[#9AA3B2] mt-1">
                 Unggah dua foto wajah dengan izin subjek.
               </p>
             </div>
 
             {/* Two Side-by-Side Photo Areas */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <FaceUploadSlot
                 title="Foto 1"
                 imageSrc="/images/face-1.svg"
@@ -176,15 +176,15 @@ export default function FaceSimilarityPage() {
             </div>
 
             {/* Full-Width Primary Button */}
-            <div className="space-y-3 pt-1">
+            <div className="space-y-2 pt-0.5">
               <button
                 type="button"
                 onClick={() => setComparedNotice(true)}
-                className="w-full rounded-full bg-[#D1FF72] text-[#11141B] text-base font-bold py-3.5 px-6 transition-all duration-200 hover:brightness-105 hover:shadow-[0_0_24px_rgba(209,255,114,0.35)] active:scale-[0.99] cursor-pointer"
+                className="w-full rounded-full bg-[#D1FF72] text-[#11141B] text-sm sm:text-base font-bold py-3 px-6 transition-all duration-200 hover:brightness-105 hover:shadow-[0_0_24px_rgba(209,255,114,0.35)] active:scale-[0.99] cursor-pointer"
               >
                 Bandingkan Wajah
               </button>
-              <p className="text-xs sm:text-sm text-[#9AA3B2] text-center">
+              <p className="text-xs text-[#9AA3B2] text-center">
                 {comparedNotice
                   ? "Pratinjau UI perbandingan ditampilkan (mode frontend)."
                   : "Foto diproses untuk sesi ini dan tidak disimpan permanen."}
@@ -193,30 +193,30 @@ export default function FaceSimilarityPage() {
           </div>
 
           {/* Right Column: Geometric Score Dashboard Card */}
-          <div className="bg-[#191E29] border border-[#292F3B] rounded-2xl p-6 sm:p-8 lg:p-9 shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
+          <div className="bg-[#191E29] border border-[#292F3B] rounded-2xl p-5 sm:p-6 lg:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
             <p className="text-xs font-bold tracking-[0.14em] uppercase text-[#D1FF72]">
               SKOR GEOMETRIS
             </p>
 
             {/* Huge Score Readout */}
-            <div className="mt-4 flex items-baseline gap-2.5">
-              <span className="text-6xl sm:text-7xl font-extrabold tracking-tight text-[#D1FF72] tabular-nums leading-none">
+            <div className="mt-3 flex items-baseline gap-2.5">
+              <span className="text-5xl sm:text-6xl font-extrabold tracking-tight text-[#D1FF72] tabular-nums leading-none">
                 82
               </span>
-              <span className="text-2xl sm:text-3xl font-bold text-[#F5F5F5] tabular-nums">
+              <span className="text-xl sm:text-2xl font-bold text-[#F5F5F5] tabular-nums">
                 /100
               </span>
             </div>
 
             {/* Feature Ratios */}
-            <div className="mt-10 space-y-5">
+            <div className="mt-6 space-y-4">
               <h2 className="text-sm font-semibold text-[#9AA3B2]">
                 Rasio fitur
               </h2>
 
-              <div className="space-y-4">
+              <div className="space-y-3">
                 {FEATURE_RATIOS.map((ratio) => (
-                  <div key={ratio.label} className="space-y-2">
+                  <div key={ratio.label} className="space-y-1.5">
                     <div className="flex items-center justify-between text-sm">
                       <span className="font-medium text-[#F5F5F5]">
                         {ratio.label}
@@ -244,14 +244,14 @@ export default function FaceSimilarityPage() {
             </div>
 
             {/* Divider */}
-            <hr className="border-[#292F3B] my-8" />
+            <hr className="border-[#292F3B] my-5" />
 
             {/* Limitation Notes */}
-            <div className="space-y-3">
+            <div className="space-y-2">
               <h3 className="text-sm font-bold text-[#D1FF72]">
                 Catatan keterbatasan
               </h3>
-              <ul className="space-y-2 text-sm text-[#9AA3B2] list-disc pl-5 marker:text-[#9AA3B2]">
+              <ul className="space-y-1.5 text-xs sm:text-sm text-[#9AA3B2] list-disc pl-5 marker:text-[#9AA3B2]">
                 {LIMITATION_NOTES.map((note) => (
                   <li key={note}>{note}</li>
                 ))}

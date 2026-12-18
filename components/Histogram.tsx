@@ -41,8 +41,8 @@ export default function Histogram({ data = DEFAULT_BINS }: HistogramProps) {
   );
 
   return (
-    <div className="bg-[#191E29]/80 border border-[#292F3B] rounded-2xl p-4 sm:p-5">
-      <div className="flex items-center justify-between mb-3">
+    <div className="bg-[#191E29]/80 border border-[#292F3B] rounded-2xl p-3.5 sm:p-4">
+      <div className="flex items-center justify-between mb-2">
         <h3 className="text-sm font-bold text-[#F5F5F5] tracking-tight">
           Histogram
         </h3>
@@ -51,7 +51,7 @@ export default function Histogram({ data = DEFAULT_BINS }: HistogramProps) {
         </span>
       </div>
 
-      <div className="w-full h-44 sm:h-48">
+      <div className="w-full h-36 xl:h-44">
         {isClient ? (
           <ResponsiveContainer width="100%" height="100%" minWidth={0}>
             <BarChart

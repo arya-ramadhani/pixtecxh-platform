@@ -74,9 +74,9 @@ export default function SegmentationPage() {
       </Sidebar>
 
       {/* Main Workspace */}
-      <section className="flex-1 p-5 sm:p-8 lg:p-10 max-w-5xl w-full mx-auto space-y-6 animate-fade-up">
+      <section className="flex-1 p-4 sm:p-6 lg:px-8 lg:py-5 max-w-5xl w-full mx-auto flex flex-col justify-center space-y-3.5 lg:space-y-4 animate-fade-up">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-[#F5F5F5]">
+          <h2 className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight text-[#F5F5F5]">
             Segmentasi Otsu · Image Workspace
           </h2>
           {selectedFile && (
@@ -87,9 +87,9 @@ export default function SegmentationPage() {
         </div>
 
         {/* Side-by-side Preview Panels */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-[540px] xl:max-w-[620px]">
           {/* Left Panel: Original Photo */}
-          <div className="space-y-2.5">
+          <div className="space-y-1.5">
             <div className="aspect-square w-full rounded-2xl overflow-hidden border border-[#292F3B] bg-[#1D222E] shadow-lg">
               <img
                 src="/images/sneaker-sample.svg"
@@ -97,11 +97,11 @@ export default function SegmentationPage() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <p className="text-sm font-medium text-[#9AA3B2]">Foto asli</p>
+            <p className="text-xs sm:text-sm font-medium text-[#9AA3B2]">Foto asli</p>
           </div>
 
           {/* Right Panel: Segmentation Binary Mask */}
-          <div className="space-y-2.5">
+          <div className="space-y-1.5">
             <div className="relative aspect-square w-full rounded-2xl overflow-hidden border border-[#292F3B] bg-[#05070A] shadow-lg">
               {showMask ? (
                 <img
@@ -120,15 +120,15 @@ export default function SegmentationPage() {
                 </div>
               )}
             </div>
-            <p className="text-sm font-medium text-[#9AA3B2]">
+            <p className="text-xs sm:text-sm font-medium text-[#9AA3B2]">
               {showMask ? "Mask biner · toggle aktif" : "Mask biner"}
             </p>
           </div>
         </div>
 
         {/* Controls Bar */}
-        <div className="space-y-4 pt-1">
-          <div className="max-w-xs">
+        <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+          <div className="w-56">
             <ToggleSwitch
               id="toggle-show-mask"
               label="Tampilkan Mask"
@@ -137,15 +137,13 @@ export default function SegmentationPage() {
             />
           </div>
 
-          <div className="flex items-center gap-2.5">
-            <button
-              type="button"
-              aria-pressed="true"
-              className="rounded-full bg-[#D1FF72] text-[#11141B] text-xs sm:text-sm font-bold px-5 py-1.5 shadow-[0_0_14px_rgba(209,255,114,0.22)] cursor-pointer"
-            >
-              Otsu
-            </button>
-          </div>
+          <button
+            type="button"
+            aria-pressed="true"
+            className="rounded-full bg-[#D1FF72] text-[#11141B] text-xs sm:text-sm font-bold px-5 py-1.5 shadow-[0_0_14px_rgba(209,255,114,0.22)] cursor-pointer"
+          >
+            Otsu
+          </button>
         </div>
 
         {/* Drag & Drop Upload Area */}
@@ -156,7 +154,7 @@ export default function SegmentationPage() {
         />
 
         {/* Result Status Line */}
-        <p className="text-sm font-semibold text-[#D1FF72]">
+        <p className="text-xs sm:text-sm font-semibold text-[#D1FF72]">
           Hasil: PNG transparan siap diunduh
         </p>
       </section>

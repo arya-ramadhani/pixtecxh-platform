@@ -56,9 +56,9 @@ export default function EnhancementPage() {
       </Sidebar>
 
       {/* Main Workspace */}
-      <section className="flex-1 p-5 sm:p-8 lg:p-10 max-w-5xl w-full mx-auto space-y-6 animate-fade-up">
+      <section className="flex-1 p-4 sm:p-6 lg:px-8 lg:py-5 max-w-5xl w-full mx-auto flex flex-col justify-center space-y-3.5 animate-fade-up">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-[#F5F5F5]">
+          <h2 className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight text-[#F5F5F5]">
             Before / After · Split Slider
           </h2>
           {selectedFile && (
@@ -73,11 +73,11 @@ export default function EnhancementPage() {
           imageSrc="/images/market-scene.svg"
           alt="Pratinjau enhancement citra sebelum dan sesudah"
           initialPosition={55}
-          aspectClass="aspect-[16/9]"
+          aspectClass="aspect-[16/9] lg:aspect-auto lg:h-[220px] xl:h-[260px]"
         />
 
         {/* Visual Sliders */}
-        <div className="bg-[#191E29]/70 border border-[#292F3B] rounded-2xl p-5 sm:p-6 space-y-5">
+        <div className="bg-[#191E29]/70 border border-[#292F3B] rounded-2xl p-3.5 sm:p-4 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
           <SliderControl
             label="Median Filter"
             value={medianValue}

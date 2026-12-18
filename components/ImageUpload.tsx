@@ -72,7 +72,7 @@ export default function ImageUpload({
           inputRef.current?.click();
         }
       }}
-      className={`w-full rounded-2xl border border-dashed px-6 py-8 sm:py-10 text-center transition-all duration-200 cursor-pointer select-none ${
+      className={`w-full rounded-2xl border border-dashed px-5 py-4 sm:py-5 text-center transition-all duration-200 cursor-pointer select-none ${
         isDragging
           ? "border-[#D1FF72] bg-[#D1FF72]/5 shadow-[0_0_24px_rgba(209,255,114,0.1)]"
           : "border-[#292F3B] bg-[#191E29]/80 hover:border-[#D1FF72]/40 hover:bg-[#191E29]"
@@ -86,9 +86,9 @@ export default function ImageUpload({
         className="sr-only"
         onChange={(e) => handleFile(e.target.files?.[0])}
       />
-      <div className="flex flex-col items-center gap-2.5">
-        <div className="w-10 h-10 rounded-full bg-[#1D222E] border border-[#292F3B] flex items-center justify-center text-[#D1FF72]">
-          <ImagePlus className="w-5 h-5" />
+      <div className="flex flex-col items-center gap-2">
+        <div className="w-9 h-9 rounded-full bg-[#1D222E] border border-[#292F3B] flex items-center justify-center text-[#D1FF72]">
+          <ImagePlus className="w-4 h-4" />
         </div>
         <p className="text-sm text-[#9AA3B2]">
           {selectedName ? (
