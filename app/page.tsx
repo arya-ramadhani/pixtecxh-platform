@@ -1,69 +1,111 @@
-import Image from "next/image";
+import React from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import BeforeAfter from "@/components/BeforeAfter";
+import FeatureCard from "@/components/FeatureCard";
 
-export default function Home() {
+const FEATURE_MODULES = [
+  {
+    title: "Segmentation",
+    description: "Pisahkan objek dari latar.",
+    href: "/segmentation",
+    thumbnailSrc: "/images/thumb-segmentation.svg",
+    thumbnailAlt: "Ilustrasi segmentasi objek dengan mask biner",
+  },
+  {
+    title: "Enhancement",
+    description: "Perbaiki kontras dan noise.",
+    href: "/enhancement",
+    thumbnailSrc: "/images/thumb-enhancement.svg",
+    thumbnailAlt: "Ilustrasi peningkatan kualitas dan kontras citra",
+  },
+  {
+    title: "Face Similarity",
+    description: "Eksplorasi proporsi wajah.",
+    href: "/face-similarity",
+    thumbnailSrc: "/images/thumb-face.svg",
+    thumbnailAlt: "Ilustrasi analisis proporsi dan landmark wajah",
+  },
+];
+
+const WORKFLOW_STEPS = [
+  "Unggah",
+  "Pilih metode",
+  "Proses",
+  "Lihat hasil",
+];
+
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+    <div className="flex-1 bg-[#11141B]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16 space-y-10 sm:space-y-12 animate-fade-up">
+        {/* Hero Section */}
+        <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column */}
+          <div className="lg:col-span-6 space-y-5 sm:space-y-6">
+            <p className="text-xs font-bold tracking-[0.16em] uppercase text-[#D1FF72]">
+              WORKSPACE CITRA DIGITAL
+            </p>
+            <h1 className="text-4xl sm:text-5xl xl:text-[3.5rem] font-extrabold tracking-tight leading-[1.06] text-[#F5F5F5]">
+              Every pixel has a purpose.
+            </h1>
+            <p className="text-base sm:text-lg text-[#9AA3B2] leading-relaxed max-w-xl">
+              Unggah foto, pilih metode, dan lihat hasil segmentasi,
+              enhancement, atau analisis wajah dalam satu tempat.
+            </p>
+            <div className="pt-1">
+              <Link
+                href="/segmentation"
+                className="inline-flex items-center justify-center rounded-full bg-[#D1FF72] text-[#11141B] text-sm sm:text-base font-bold px-7 py-3.5 transition-all duration-200 hover:brightness-105 hover:shadow-[0_0_24px_rgba(209,255,114,0.38)] active:scale-[0.98]"
+              >
+                Mulai Pengolahan
+              </Link>
+            </div>
+          </div>
+
+          {/* Right Column: Before-After Visual */}
+          <div className="lg:col-span-6">
+            <BeforeAfter
+              imageSrc="/images/market-scene.svg"
+              alt="Ilustrasi before-after pengolahan citra"
+              initialPosition={55}
+              aspectClass="aspect-[16/10]"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+          </div>
+        </section>
+
+        {/* Feature Cards Row */}
+        <section aria-label="Modul pengolahan citra" className="space-y-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {FEATURE_MODULES.map((mod) => (
+              <FeatureCard
+                key={mod.href}
+                title={mod.title}
+                description={mod.description}
+                href={mod.href}
+                thumbnailSrc={mod.thumbnailSrc}
+                thumbnailAlt={mod.thumbnailAlt}
+              />
+            ))}
+          </div>
+
+          {/* Workflow Strip */}
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-2 text-sm">
+            <span className="font-bold text-[#D1FF72] mr-1">Alur</span>
+            {WORKFLOW_STEPS.map((step, index) => (
+              <React.Fragment key={step}>
+                <span className="text-[#9AA3B2] font-medium">{step}</span>
+                {index < WORKFLOW_STEPS.length - 1 && (
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="w-3.5 h-3.5 text-[#9AA3B2]/70"
+                  />
+                )}
+              </React.Fragment>
+            ))}
+          </div>
+        </section>
+      </div>
     </div>
   );
 }

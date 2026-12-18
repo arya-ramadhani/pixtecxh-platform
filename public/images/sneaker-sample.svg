@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F7F5" />
+      <stop offset="100%" stop-color="#E8E8E4" />
+    </radialGradient>
+    <linearGradient id="canvasBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B2E36" />
+      <stop offset="55%" stop-color="#191B21" />
+      <stop offset="100%" stop-color="#0E1014" />
+    </linearGradient>
+    <linearGradient id="soleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F7F5" />
+      <stop offset="100%" stop-color="#DCDCDA" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <rect width="500" height="500" fill="url(#studioBg)" />
+
+  <!-- Hanging lace loop at top -->
+  <path d="M275,0 C272,48 258,86 246,120" fill="none" stroke="#E2E2DE" stroke-width="5" stroke-linecap="round" />
+  <path d="M286,0 C282,52 266,90 256,124" fill="none" stroke="#D5D5D0" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Sneaker main silhouette tilted slightly like Reference Image 2 -->
+  <g transform="translate(55, 88) rotate(-7 200 180)" filter="url(#softShadow)">
+    <!-- Upper high-top collar & heel -->
+    <path d="M98,74
+             L194,64
+             L226,158
+             C248,185 294,205 338,214
+             C364,219 378,236 376,256
+             L374,274
+             L68,274
+             L64,234
+             C64,195 76,142 98,74 Z"
+          fill="url(#canvasBody)" />
+
+    <!-- White ankle collar lining edge -->
+    <path d="M98,74 L194,64 L197,76 L95,86 Z" fill="#EAEAE6" opacity="0.22" />
+
+    <!-- White stitching along upper -->
+    <path d="M104,90 C100,152 96,196 92,232" fill="none" stroke="#D0D3DB" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.55" />
+    <path d="M188,78 C206,136 226,184 260,214" fill="none" stroke="#D0D3DB" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.55" />
+
+    <!-- Rubber toe cap -->
+    <path d="M312,212
+             C346,216 375,230 377,258
+             L375,274
+             L292,274
+             C292,248 298,224 312,212 Z"
+          fill="#F2F2EE" />
+    <path d="M315,213 C332,226 338,248 336,274" fill="none" stroke="#D5D5CF" stroke-width="2" />
+
+    <!-- White rubber midsole -->
+    <path d="M64,256 L378,256 L376,284 C376,289 370,292 362,292 L76,292 C68,292 64,288 64,282 Z"
+          fill="url(#soleGrad)" />
+    <!-- Foxing stripe -->
+    <path d="M65,268 L377,268" fill="none" stroke="#181A20" stroke-width="3" />
+    <path d="M65,257 L377,257" fill="none" stroke="#181A20" stroke-width="2" />
+
+    <!-- Ankle star patch -->
+    <circle cx="144" cy="148" r="24" fill="#F4F4F0" stroke="#191B21" stroke-width="2" />
+    <circle cx="144" cy="148" r="20" fill="none" stroke="#22252C" stroke-width="1" stroke-dasharray="2 2" />
+    <polygon points="144,134 148,144 158,144 150,150 153,160 144,154 135,160 138,150 130,144 140,144"
+             fill="#181A20" />
+
+    <!-- Metal eyelets & white laces -->
+    <g fill="#D5D7DD">
+      <circle cx="202" cy="88" r="4" />
+      <circle cx="212" cy="112" r="4" />
+      <circle cx="224" cy="136" r="4" />
+      <circle cx="238" cy="160" r="4" />
+      <circle cx="256" cy="182" r="4" />
+      <circle cx="276" cy="200" r="4" />
+      <circle cx="298" cy="214" r="4" />
+    </g>
+    <g stroke="#F6F6F2" stroke-width="4.5" stroke-linecap="round">
+      <line x1="202" y1="88" x2="216" y2="82" />
+      <line x1="212" y1="112" x2="227" y2="106" />
+      <line x1="224" y1="136" x2="240" y2="130" />
+      <line x1="238" y1="160" x2="255" y2="154" />
+      <line x1="256" y1="182" x2="274" y2="176" />
+      <line x1="276" y1="200" x2="294" y2="195" />
+      <line x1="298" y1="214" x2="314" y2="210" />
+    </g>
+  </g>
+</svg>

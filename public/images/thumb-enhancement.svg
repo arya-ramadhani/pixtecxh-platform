@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="14" fill="#131720" />
+  <!-- Left noisy/muted side -->
+  <rect x="14" y="18" width="46" height="84" rx="8" fill="#232936" />
+  <circle cx="28" cy="40" r="2" fill="#647084" />
+  <circle cx="44" cy="54" r="2" fill="#647084" />
+  <circle cx="32" cy="74" r="2" fill="#647084" />
+  <circle cx="48" cy="84" r="2" fill="#647084" />
+  <!-- Right enhanced histogram / contrast bars -->
+  <rect x="62" y="18" width="44" height="84" rx="8" fill="#191E29" />
+  <rect x="66" y="72" width="7" height="22" rx="2" fill="#D1FF72" opacity="0.55" />
+  <rect x="76" y="54" width="7" height="40" rx="2" fill="#D1FF72" opacity="0.8" />
+  <rect x="86" y="38" width="7" height="56" rx="2" fill="#D1FF72" />
+  <rect x="96" y="60" width="7" height="34" rx="2" fill="#D1FF72" opacity="0.7" />
+  <!-- Vertical divider -->
+  <line x1="60" y1="14" x2="60" y2="106" stroke="#D1FF72" stroke-width="2" />
+  <circle cx="60" cy="60" r="5" fill="#D1FF72" />
+</svg>

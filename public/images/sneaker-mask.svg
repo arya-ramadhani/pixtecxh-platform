@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Pure binary background -->
+  <rect width="500" height="500" fill="#05070A" />
+
+  <!-- Matching binary mask silhouette of the sneaker -->
+  <g transform="translate(55, 88) rotate(-7 200 180)">
+    <path d="M98,74
+             L194,64
+             L226,158
+             C248,185 294,205 338,214
+             C364,219 378,236 376,256
+             L378,256
+             L376,284
+             C376,289 370,292 362,292
+             L76,292
+             C68,292 64,288 64,282
+             L64,234
+             C64,195 76,142 98,74 Z"
+          fill="#F5F5F5" />
+  </g>
+</svg>

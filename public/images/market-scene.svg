@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E4F63" />
+      <stop offset="100%" stop-color="#6B7E8F" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B4D42" />
+      <stop offset="60%" stop-color="#43382F" />
+      <stop offset="100%" stop-color="#2D2520" />
+    </linearGradient>
+    <linearGradient id="canopy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9C8A9" />
+      <stop offset="50%" stop-color="#EAD9BA" />
+      <stop offset="100%" stop-color="#C8B48E" />
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFF5D6" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="rugPatternA" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#8C2D2D" />
+      <polygon points="20,4 36,20 20,36 4,20" fill="#D99B43" />
+      <polygon points="20,11 29,20 20,29 11,20" fill="#234B5E" />
+      <circle cx="20" cy="20" r="3" fill="#F2E4C9" />
+    </pattern>
+    <pattern id="rugPatternB" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#204459" />
+      <rect x="4" y="4" width="24" height="24" fill="none" stroke="#E5B96B" stroke-width="2" />
+      <polygon points="16,6 26,16 16,26 6,16" fill="#C44D34" />
+      <circle cx="16" cy="16" r="3" fill="#F6EFE2" />
+    </pattern>
+    <pattern id="rugPatternC" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#D9CEB8" />
+      <path d="M0,14 L14,0 L28,14 L14,28 Z" fill="none" stroke="#6B3E2E" stroke-width="2" />
+      <circle cx="14" cy="14" r="3.5" fill="#B54935" />
+    </pattern>
+  </defs>
+
+  <!-- Background wall & shop interior -->
+  <rect width="800" height="500" fill="url(#wall)" />
+  <rect x="190" y="0" width="410" height="360" fill="#1C1815" />
+
+  <!-- Stone blocks on right -->
+  <g fill="#6D5E52" stroke="#362D27" stroke-width="2" opacity="0.75">
+    <rect x="605" y="20" width="95" height="52" rx="3" />
+    <rect x="704" y="20" width="96" height="52" rx="3" />
+    <rect x="635" y="76" width="105" height="54" rx="3" />
+    <rect x="744" y="76" width="56" height="54" rx="3" />
+    <rect x="605" y="134" width="115" height="58" rx="3" />
+    <rect x="724" y="134" width="76" height="58" rx="3" />
+    <rect x="615" y="196" width="90" height="56" rx="3" />
+    <rect x="709" y="196" width="91" height="56" rx="3" />
+  </g>
+
+  <!-- Overhead awning / canopy -->
+  <path d="M0,0 L480,0 L460,55 Q330,72 200,52 Q90,38 0,68 Z" fill="url(#canopy)" />
+  <path d="M460,55 Q520,66 575,54 L590,0 L480,0 Z" fill="#C4AF87" />
+
+  <!-- Hanging woven bags inside shop -->
+  <g transform="translate(230, 35)">
+    <line x1="25" y1="0" x2="25" y2="38" stroke="#D1C1A5" stroke-width="2" />
+    <rect x="0" y="38" width="50" height="62" rx="6" fill="url(#rugPatternA)" />
+    <line x1="95" y1="0" x2="95" y2="48" stroke="#D1C1A5" stroke-width="2" />
+    <rect x="66" y="48" width="58" height="70" rx="8" fill="url(#rugPatternB)" />
+    <line x1="165" y1="0" x2="165" y2="30" stroke="#D1C1A5" stroke-width="2" />
+    <rect x="138" y="30" width="54" height="66" rx="7" fill="#A64B2A" />
+    <polygon points="165,42 184,63 165,84 146,63" fill="#E8C27A" />
+    <line x1="238" y1="0" x2="238" y2="52" stroke="#D1C1A5" stroke-width="2" />
+    <rect x="212" y="52" width="52" height="64" rx="8" fill="url(#rugPatternC)" />
+  </g>
+
+  <!-- Left large framed tapestry -->
+  <g transform="translate(28, 128)">
+    <rect x="0" y="0" width="196" height="236" rx="3" fill="#E3D7C3" stroke="#9E8B70" stroke-width="4" />
+    <rect x="18" y="18" width="160" height="200" fill="#B9A68B" stroke="#5A3928" stroke-width="3" />
+    <rect x="36" y="36" width="124" height="164" fill="url(#rugPatternC)" />
+    <rect x="62" y="66" width="72" height="104" fill="#6F3728" />
+    <polygon points="98,80 124,118 98,156 72,118" fill="#E0B667" />
+    <circle cx="98" cy="118" r="12" fill="#214457" />
+  </g>
+
+  <!-- Middle hanging rugs and ceramic/basket shelf -->
+  <g transform="translate(248, 165)">
+    <!-- Baskets -->
+    <ellipse cx="48" cy="128" rx="44" ry="20" fill="#B58A52" />
+    <path d="M4,128 Q48,176 92,128 Z" fill="#996F3C" />
+    <ellipse cx="142" cy="122" rx="38" ry="18" fill="#C49A62" />
+    <path d="M104,122 Q142,165 180,122 Z" fill="#A67C46" />
+  </g>
+
+  <!-- Hanging blue & gold medallion textile -->
+  <g transform="translate(465, 110)">
+    <rect x="0" y="0" width="110" height="150" rx="4" fill="#2A586E" stroke="#E0B667" stroke-width="3" />
+    <circle cx="55" cy="75" r="34" fill="#C84F37" />
+    <circle cx="55" cy="75" r="20" fill="#E9C87B" />
+    <circle cx="55" cy="75" r="8" fill="#1D3E4E" />
+  </g>
+
+  <!-- Foliage / potted plants in center-right -->
+  <g transform="translate(550, 95)">
+    <circle cx="48" cy="72" r="38" fill="#3F6B3B" />
+    <circle cx="76" cy="52" r="32" fill="#528749" />
+    <circle cx="28" cy="96" r="28" fill="#2F542C" />
+    <circle cx="82" cy="98" r="30" fill="#467A40" />
+    <!-- Bright flower accents -->
+    <circle cx="62" cy="48" r="5" fill="#E86A58" />
+    <circle cx="40" cy="68" r="4.5" fill="#F2C94C" />
+    <circle cx="84" cy="78" r="5" fill="#E86A58" />
+  </g>
+
+  <!-- Right display rack -->
+  <g transform="translate(705, 195)">
+    <rect x="0" y="0" width="66" height="210" rx="4" fill="#2B241E" stroke="#75614C" stroke-width="2" />
+    <g fill="#D8C29D">
+      <rect x="10" y="14" width="18" height="28" rx="2" />
+      <rect x="38" y="14" width="18" height="28" rx="2" />
+      <rect x="10" y="54" width="18" height="28" rx="2" fill="#C44D34" />
+      <rect x="38" y="54" width="18" height="28" rx="2" fill="#2C5E73" />
+      <rect x="10" y="94" width="18" height="28" rx="2" fill="#E0B667" />
+      <rect x="38" y="94" width="18" height="28" rx="2" />
+      <rect x="10" y="134" width="18" height="28" rx="2" fill="#3E6B47" />
+      <rect x="38" y="134" width="18" height="28" rx="2" fill="#9E3B2B" />
+    </g>
+  </g>
+
+  <!-- Lower draped carpets row -->
+  <g transform="translate(0, 320)">
+    <rect x="180" y="10" width="115" height="170" fill="url(#rugPatternA)" stroke="#241B17" stroke-width="2" />
+    <rect x="295" y="15" width="120" height="165" fill="url(#rugPatternC)" stroke="#241B17" stroke-width="2" />
+    <rect x="415" y="8" width="105" height="172" fill="url(#rugPatternB)" stroke="#241B17" stroke-width="2" />
+    <rect x="520" y="20" width="95" height="160" fill="#B54935" stroke="#241B17" stroke-width="2" />
+    <polygon points="567,42 598,95 567,148 536,95" fill="#EAD7B7" />
+    <polygon points="567,62 586,95 567,128 548,95" fill="#214457" />
+  </g>
+
+  <!-- Foreground cobblestone ground -->
+  <rect x="0" y="458" width="800" height="42" fill="#352E29" />
+  <rect x="0" y="458" width="800" height="4" fill="#54483F" />
+
+  <!-- Warm sunbeam lighting -->
+  <polygon points="360,0 800,0 800,500 220,500" fill="url(#sunbeam)" />
+</svg>
